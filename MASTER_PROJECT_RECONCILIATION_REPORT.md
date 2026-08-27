@@ -145,3 +145,11 @@ Following the audit, the recommended safe phase was executed locally. A pure-Jav
 The complete Android JVM suite now reports **50 tests with zero failures, zero errors, and zero skipped tests**. `clean` and `assembleDebug` both pass. The current debug APK is `app/build/outputs/apk/debug/app-debug.apk`, 3,500,201 bytes, SHA-256 `c4a95eab286e02457bdbd21014c1802ed90fe7e1a0f1084fbe22da0aac10b405`. The exact local Android commit scope is now twelve files: the ten previously audited measurement-foundation files plus `MeasurementSession.java` and `MeasurementSessionTest.java`.
 
 This remains a local-only change. No GitHub push, GPS permission, map provider, external API, paid service, cloud deployment, toolchain upgrade, or UI change was performed.
+
+## Final execution update — foreground field survey
+
+The recommended Android phase was implemented and committed locally as `8025050ce801f1682593873b761056be8604deee` (`Add offline-first foreground field survey`). The commit contains exactly 15 audited files: the survey activity, XML screen and entry point, foreground permissions, no-key OSM/Leaflet map asset, local JSON repository contract/adapter, area catalog plot unit, focused tests, TODO ledger, and phase report.
+
+The Android verification suite passed with 52 tests, zero failures, zero errors, and zero skipped tests. Clean and debug assembly passed. The debug APK was valid and reported package `com.example.unitconverter`, minimum SDK 21, target SDK 31. No device was attached, so runtime GPS permission, WebView tile loading, map taps, rotation, and local save/reopen behavior remain explicitly unverified on physical hardware.
+
+`origin/main` remains unchanged at `25c25c2c901dddd70f02ab9535196cf78c0e514e`; no push occurred. The next safe phase is saved-survey browsing and reopening/editing. GPS background tracking, paid services, cloud sync, external API keys, and certified-survey claims remain outside scope.
