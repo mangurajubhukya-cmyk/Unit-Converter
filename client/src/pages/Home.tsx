@@ -300,7 +300,7 @@ export default function Home() {
     <div className="app-shell">
       <header className="topbar">
         <a className="brand" href="#converter" aria-label="Unit Desk home">
-          <img src="/manus-storage/unit-desk-logo_18048051.png" alt="" className="brand-mark" />
+          <img src={`${import.meta.env.BASE_URL}assets/unit-desk-logo_18048051.png`} alt="" className="brand-mark" />
           <span className="brand-lockup"><strong>UNIT</strong><em>DESK</em></span>
         </a>
         <div className="topbar-actions">
@@ -340,7 +340,7 @@ export default function Home() {
               <p className="lead">Choose units, enter a value, calculate.</p>
             </div>
             <div className="measurement-image" aria-hidden="true">
-              <img src="/manus-storage/measurement-thread_75249a09.png" alt="" />
+              <img src={`${import.meta.env.BASE_URL}assets/measurement-thread_75249a09.png`} alt="" />
             </div>
           </div>
 
@@ -407,7 +407,7 @@ export default function Home() {
               </div>
             </section>
             <aside className="system-card">
-              <img src="/manus-storage/category-mosaic_397e9622.png" alt="Abstract measurement tools" />
+              <img src={`${import.meta.env.BASE_URL}assets/category-mosaic_397e9622.png`} alt="Abstract measurement tools" />
               <div><span>REFERENCE SYSTEM</span><p>Common scales, units, and intervals—kept ready for use.</p></div>
             </aside>
           </div>
